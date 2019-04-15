@@ -14,4 +14,8 @@
 * 용어2
   * 용어2-1
 # 문서 링크
-[Test] (http://github.com/plasticmandarin/study)
+[Test] (https://github.com/plasticmandarin/study)
+
+[미생성 문서] (https://github.com/plasticmandarin/study/wiki/미생성)
+
+[[미생성 문서2]]
